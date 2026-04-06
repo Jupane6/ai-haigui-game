@@ -1,0 +1,9 @@
+# 根级：与子目录 .gitignore 配合，避免误提交密钥与构建产物
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+**/*.log
+.DS_Store
+*.tsbuildinfo
